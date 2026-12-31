@@ -42,7 +42,9 @@ def fillout2C(dACr, AB, BC):                             # banana.ml: fillout2C
     arcB = prearc + k * pi25
     dAC = CI.iloc(dAB, dBC, arcB)
     if ll(dAC, two * kappa): return None
-    dAC = merge(CI.max2(two * kappa, min_I(dAC)), max_I(dAC))
+    # d_AC >= 2 kappa for disjoint pentagons: raise the lower endpoint to the LOWER endpoint of the enclosure of
+    # 2 kappa.  banana.ml of code v006 (fillout2C) raises it to the upper one, by max2_I, which loses d_AC = 2 kappa.
+    dAC = I(max((two * kappa).hi if MUT == "kappa-upper" else (two * kappa).lo, dAC.lo), dAC.hi)
     arcC = CI.iarc(dAC, dBC, dAB); arcA = CI.iarc(dAC, dAB, dBC)
     if MUT == "arcs": arcA, arcC = arcC, arcA
     a = CI.areamin_acute(dAC, dAB, dBC)
@@ -122,8 +124,22 @@ def _run(idx, controls):
     return ok
 def run_stage2():
     """one_iso2C and one_iso2C' (the two-contact jobs of dimer_group1): eight boxes and two controls"""
-    return _run(range(8), [("one_iso2C midpointer (False, True) without theta_ABC > 0", "no-theta", 2),
-                           ("one_iso2C' midpointer (False, True) without the area alternative", "iso-area", 6)])
+    ok = _run(range(8), [("one_iso2C midpointer (False, True) without theta_ABC > 0", "no-theta", 2),
+                         ("one_iso2C' midpointer (False, True) without the area alternative", "iso-area", 6)])
+    return shared_edge() and ok
+def shared_edge():
+    """A and C share an edge and B touches its endpoint (x = 0, alpha = pi/10 twice): d_AC = 2 kappa exactly, and
+    the reconstruction must enclose it; with the upper endpoint of 2 kappa as the floor (control) it must not."""
+    def encloses(mut):
+        global MUT
+        MUT = mut
+        try: r = mk2C(merge(two * kappa, q(179, 100)), [ZERO, pi15 / two] * 2, (True, True))
+        finally: MUT = None
+        return r is not None and bool(arb(r[3][0].lo) <= 2 * CI.KAP) and bool(2 * CI.KAP <= arb(r[3][0].hi))
+    good, bad = encloses(None), encloses("kappa-upper")
+    print("   shared edge, d_AC = 2 kappa enclosed: %s" % good, flush=True)
+    print("   control: shared edge with the upper endpoint of 2 kappa as the floor       enclosed: %s (must be False)" % bad, flush=True)
+    return good and not bad
 def run_squeeze():
     """squeeze: its preliminary inequality, the job, and two controls"""
     top = q(232, 100); pre = gg(kappa * B.sqrt_I(top * top - (two * kappa) * (two * kappa)), AK + EPSN)

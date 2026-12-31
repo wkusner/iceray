@@ -13,6 +13,8 @@ Where the code is (module.function in lib/; "<-" names the source of the release
     tests         two_contact.one_iso2C, one_iso2Cp (<- dimer.ml: one_iso2C, one_iso2C')
     triangle      two_contact.mk2C (-> ellthetax_sgn, fillout2C -> getint; <- banana.ml: mk2C, fillout2C, and
                   pent.ml: getint)
+    shared edge   two_contact.shared_edge: fillout2C must enclose d_AC = 2 kappa where A and C share an edge; the
+                  control puts the floor at the upper endpoint of 2 kappa, as banana.ml of code v006 does
     pair test     pet.pet (<- pet.ml), called by two_contact.fillout2C
     chart         chart_intervals.ellxmono, thetamono, thetapmono, iarc, iloc, areamin_acute (<- pent.ml)
     arithmetic    class I of pet.py with the operations of fastiv.py
