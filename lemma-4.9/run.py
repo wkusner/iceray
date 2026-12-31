@@ -1,6 +1,30 @@
 """Lemma 4.9 [lemma:172]: the bound 1.72.
 
 Jobs of the release: pinwheel17215, lj17215, tj17215, pint17215, onedeltajmin.
+
+Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
+  step 17215
+    driver        triple_jobs.run: each name is a row of triple_jobs.JOBS (test, box, whether it must finish),
+                  subdivided by triple_jobs.replay
+    test          triple_jobs.one172 (<- pent.ml: one172): a side > 1.7215, or area > a_crit
+    domain        boxes triple_jobs.DOM; out-of-domain tests triple_jobs.OUT ("pinwheel": the release's test;
+                  "pinwheel, whole triangle": alpha + beta > pi/5 only)
+    chart         triple_charts.BASE: pinwheel.pinwheeledge, triple_charts.ljedge_ext, tjedge_ext, pintedge_ext
+                  (<- pent.ml: pinwheeledge, ljedge_extended, tjedge_extended, pintedge_extended)
+                  built on pinwheel.lawsines and chart_intervals.ellxmono (-> ellxmono_r -> ellx -> iloc)
+    area          chart_intervals.area_I
+    arithmetic    class I of pet.py with the operations of fastiv.py
+    controls      the two rows of triple_jobs.JOBS named in the step (false bounds; must not finish)
+  step onedeltajmin
+    driver        triple_jobs.run: each name is a row of triple_jobs.JOBS (test, box, whether it must finish),
+                  subdivided by triple_jobs.replay
+    test          triple_jobs.one1237 with the bound 1.5 (<- pent.ml)
+    domain        box triple_jobs.DOM["delta"]; out-of-domain test triple_jobs.OUT["delta"]
+    chart         triple_charts.deltajedge (<- pent.ml: deltajedge)
+                  built on pinwheel.lawsines and chart_intervals.ellxmono (-> ellxmono_r -> ellx -> iloc)
+    area          chart_intervals.areamin_acute (-> area_I)
+    arithmetic    class I of pet.py with the operations of fastiv.py
+    controls      the row of triple_jobs.JOBS named in the step (a false bound; must not finish)
 """
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lib"))
