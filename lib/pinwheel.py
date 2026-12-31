@@ -11,7 +11,8 @@ some side is certainly longer than 1.8, or the interval area is certainly above 
 What a completed run shows: for every point (alpha, beta, x_gamma) of the box [0, pi/5]^2 x [0, 2 sigma] inside
 the angle domain, the chart's three lengths have a side > 1.8 or interval area > 1.262.
 Angle domains:  whole     alpha + beta <= pi/5 (the whole angle triangle)
-                release   the release's test: beta <= alpha, alpha + 2 beta >= pi/5, alpha + beta <= pi/5 (half of it)
+                release   beta <= alpha, alpha + 2 beta >= pi/5, alpha + beta <= pi/5 (half of it): the test of an earlier
+                          release.  Code v006 tests alpha + beta > pi/5 only (pent.ml: outdomfn_pinwheel), the whole triangle
 """
 from flint import arb
 import chart_intervals as CI

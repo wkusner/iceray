@@ -6,8 +6,9 @@ failure below 1e-8); an undefined value accepts nothing:
    *1237         out of domain, or areamin_acute > 1.237
    onedeltajmin  out of domain (beta > alpha, or alpha + beta > pi/5), or areamin_acute > 1.5,
                  on [0, pi/5]^2 x [0, 2 (sigma - sigma/(2 kappa))]
-The two pinwheel jobs are run twice: with the release's out-of-domain test (beta > alpha, or alpha + 2 beta < pi/5,
-or alpha + beta > pi/5: half of the angle triangle) and with the test alpha + beta > pi/5 only (the whole triangle).
+The two pinwheel jobs are run twice: with the out-of-domain test of an earlier release (beta > alpha, or
+alpha + 2 beta < pi/5, or alpha + beta > pi/5: half of the angle triangle) and with the test alpha + beta > pi/5 only
+(the whole triangle), which is the test of code v006 (pent.ml: outdomfn_pinwheel).
 Charts: the transcriptions of triple_charts.py; ellxmono, area_I, areamin_acute those of chart_intervals.py;
 arithmetic of fastiv.py.  A finished run is an independent derivation of the job's claim; it is not a run of the
 release.  Controls (must not finish): one false claim for each kind of job.

@@ -4,6 +4,11 @@ Jobs of the release: dimer_group2, dimer_group3, dimer_group4.
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   steps dimer_group2, dimer_group3, dimer_group4
+    claim         for each ordered pair of types of the group, at every point of the box: the first chart is out of
+                  domain, or the first triangle has areamin_acute > a_crit, or AC is certainly shorter than AB or BC,
+                  or the second chart is out of domain, or areamin(first) + areamin(second) > 2 a_crit - eps (eps = 0
+                  in groups 2 and 3, 0.007 in group 4); in group 3 also: d_AD > d_AC + 0.03 and d_AD > 1.8 (four
+                  pairs), or the box lies within 0.01 of the ice-ray point
     driver        dimer_jobs.run: the jobs of the group and its control (dimer_jobs.CONTROL) from dimer_jobs.jobs,
                   whose pairs of types are dimer_jobs.G2, G3, G4; each job is run by dimer_jobs.work in a worker
                   process and subdivided by dimer_jobs.replay

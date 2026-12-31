@@ -43,7 +43,7 @@ def fillout2C(dACr, AB, BC):                             # banana.ml: fillout2C
     dAC = CI.iloc(dAB, dBC, arcB)
     if ll(dAC, two * kappa): return None
     # d_AC >= 2 kappa for disjoint pentagons: raise the lower endpoint to the LOWER endpoint of the enclosure of
-    # 2 kappa.  banana.ml of code v006 (fillout2C) raises it to the upper one, by max2_I, which loses d_AC = 2 kappa.
+    # 2 kappa.  The upper endpoint (max2, as this line stood until commit 6d20e2a) would lose d_AC = 2 kappa.
     dAC = I(max((two * kappa).hi if MUT == "kappa-upper" else (two * kappa).lo, dAC.lo), dAC.hi)
     arcC = CI.iarc(dAC, dBC, dAB); arcA = CI.iarc(dAC, dAB, dBC)
     if MUT == "arcs": arcA, arcC = arcC, arcA

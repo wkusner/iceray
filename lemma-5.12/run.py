@@ -4,6 +4,10 @@ Job of the release: mitm_calc_pent4_6D_postcluster (meet-in-the-middle search).
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   every search step
+    claim         when the search ends in success: no central triangle of its family, with a peripheral two-contact
+                  triangle of its peripheral family glued along each key edge, has total area at most the target
+                  (engine.py states this in full). Key edges, target and the initial cap on the central area are in
+                  the table below
     driver        search_run.run; the data of the search is searches.SEARCH[name] (<- mitm-calcs.ml): a row of
                   searches_six.TABLE6, completed by searches_six.make6;
                   it is run by engine.Engine, one round being Engine.step
@@ -17,6 +21,8 @@ Where the code is (module.function in lib/; "<-" names the source of the release
                   engine.sqrt_cut
   search                       chart  out-of-domain test of the central pass
     calc_pent4_6D_postcluster  6D     written in its row of searches_six.TABLE6
+  search                         key edges  target (total area)        cap on the central area
+    calc_pent4_6D_postcluster    AB BC AC   4 a_crit                   a_crit + 3 eps_N
   central chart and its reconstruction:
     6D  no contact: searches_six.fill6 -> fillout.fillout6D (<- banana.ml: fillout6D)
   peripheral test: searches.PER["init2Cps"]

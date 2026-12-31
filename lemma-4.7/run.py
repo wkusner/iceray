@@ -4,6 +4,8 @@ Job of the release: onedeltajmin.
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   step onedeltajmin
+    claim         at every point of the box [0, pi/5]^2 x [0, 2 (sigma - sigma/(2 kappa))]: out of domain (beta >
+                  alpha, or alpha + beta > pi/5), or areamin_acute > 1.5
     driver        triple_jobs.run: each name is a row of triple_jobs.JOBS (test, box, whether it must finish),
                   subdivided by triple_jobs.replay
     test          triple_jobs.one1237 with the bound 1.5 (<- pent.ml)

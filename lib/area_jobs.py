@@ -109,7 +109,8 @@ def run(names):
     return ok
 
 def run_pinwheel():
-    """small3C_area, pinwheel case: the release's half of the angle triangle, the whole triangle, and a control"""
+    """small3C_area, pinwheel case: half of the angle triangle (the test of an earlier release), the whole triangle
+    (the test of code v006), and a control"""
     import pinwheel as PW
     ok = True
     for mode, amin, expect in (("release", (1262, 1000), True), ("whole", (1262, 1000), True), ("control", (127, 100), False)):

@@ -5,8 +5,13 @@ searches), and the start-up assertion of mitm-calcs.ml used by case 0.
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   step start-up-assertion
+    claim         area(1.72, 1.8, 1.8) > a_crit + eps_N + eps_M
     assertions.pent2_case0 -> assertions._check (Arb, 256 bits; <- the assertion at the start of mitm-calcs.ml)
   every search step
+    claim         when the search ends in success: no central triangle of its family, with a peripheral two-contact
+                  triangle of its peripheral family glued along each key edge, has total area at most the target
+                  (engine.py states this in full). Key edges, target and the initial cap on the central area are in
+                  the table below
     driver        search_run.run; the data of the search is searches.SEARCH[name] (<- mitm-calcs.ml): a row of
                   searches.TABLE, completed by searches.make;
                   it is run by engine.Engine, one round being Engine.step
@@ -24,6 +29,12 @@ Where the code is (module.function in lib/; "<-" names the source of the release
     calc_pent2_postcluster_case2  5D     searches.pd on (thBCA, thCBA)
     calc_pent2_postcluster_case3  5D     searches.pd on (thACB, thCAB)
     calc_pent2_postcluster_case4  5D     searches.pd on (thABC, thBAC)
+  search                            key edges  target (total area)        cap on the central area
+    calc_pent2_postcluster_case0    AC         2 a_crit + eps_M           a_crit + eps_N + eps_M
+    calc_pent2_postcluster_case1    AB         2 a_crit + eps_M           a_crit + eps_N + eps_M
+    calc_pent2_postcluster_case2    AB         2 a_crit + eps_M           a_crit + eps_N + eps_M
+    calc_pent2_postcluster_case3    BC         2 a_crit + eps_M           a_crit + eps_N + eps_M
+    calc_pent2_postcluster_case4    BC         2 a_crit + eps_M           a_crit + eps_N + eps_M
   central chart and its reconstruction:
     2C  two contacts: two_contact.mk2C (through the function fill of searches.make)
     5D  one contact: searches.fill5 -> fillout.fillout5D (<- banana.ml: fillout5D)

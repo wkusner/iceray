@@ -6,6 +6,8 @@ uses it.
 
 Where the code is (module.function in lib/):
   step suite
+    claim         each of the 161 checks of the release's Mathematica suite holds: identities exactly, strict
+                  inequalities and printed decimals in Arb at 200 bits
     driver        suite.run prints the checks and returns the verdict.  The checks themselves are computed when
                   suite.py is imported, section by section of suite.CHECKS
     each check    suite.exact (an identity; control: a constant perturbed), suite.positive (an inequality in Arb;

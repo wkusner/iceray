@@ -2,7 +2,8 @@
 
 theta_banana(l, t) and theta_banana_neg(l, t) (ocaml/banana.ml; transcription banana.py) return an interval J meant
 to contain the receptor's inclination alpha - t of every contact with (t, l) in the rectangle, on the side h >= 0
-and h <= 0 of the edge's midpoint.  That J is right rests on a contract that the release states and does not prove.
+and h <= 0 of the edge's midpoint.  That J is right rests on what the release's source calls a contract; the paper proves it (Appendix A.3).
+That proof is not relied on here.
 Here J is checked call by call from the pair chart alone,
       c(h, phi) = p + Rot(phi)(kappa, h),  p = (1, 0),   l = |c|,  t = arg c,  alpha = phi + pi/5,
 for h in [0, sigma] (theta_banana) or [-sigma, 0] (theta_banana_neg) and phi in [-pi/5, pi/5].  The chart is inverted

@@ -5,9 +5,14 @@ that have a one-contact (5D) central chart.
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   step identities
+    claim         the exact identities E1 to E5 of banana_identities.py for the chart c(h, phi) of two pentagons in
+                  contact (Jacobian, derivatives of length and inclination, the boundary curves I to V, theta_hpos,
+                  the special points)
     banana_identities.run: each row of banana_identities.CHECKS (an identity and the same with one term altered),
     decided by banana_identities.zero (exact division modulo banana_identities.REL, SymPy)
   step contact-domain
+    claim         the exact identities F1, F2, F3 used in the description of the contact domain column by column; the
+                  comparison at sample points is numerical, a check on the hand proof and not a proof
     banana_domain.run: the identities F1, F2, F3 of banana_domain.py, decided by banana_domain.zero; then the
     numerical comparison banana_domain.sample (-> in_D, columns)
   Neither step imports another module of lib/.  What the identities are about is in banana.py (theta_hpos, the

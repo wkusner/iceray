@@ -8,6 +8,23 @@ workers, ckpt and resume matter to the searches (and workers to the dimer groups
 and then "RESULT: PASS" or "RESULT: FAIL".  Every step runs in a Python process of its own: fastiv.py changes the
 interval class of pet.py for the modules that import it, and a step must not depend on what another step imported.
 The exit status is 0 only if every step run has passed.
+
+Words used in the commentary of the parts (the block "Where the code is" of each run.py):
+  job          a calculation of the release (the OCaml code of the paper), under the release's name
+  step         what this code runs for one or more jobs; claim: what a step that passes has shown
+  chart        a parametrisation of a family of triangles of pentagon centres by contact parameters; its box is the
+               product of the parameter ranges, and "out of domain" marks a part of the box with no admissible triangle
+  2C, 5D, 6D   the central chart of a search: the central triangle has two contacts (4 parameters), one contact
+               (5 parameters) or none (6 parameters)
+  replay       the subdivision of a job's box by bisection until the job's test is certain on every piece; it fails
+               when a piece is narrower than 1e-8
+  control      the same run with one test altered (the module's variable MUT, or a false bound); it must not finish
+  ->, <-       a -> b: a calls b.   a (<- f.ml: g): a is transcribed from g of the release's file f.ml
+  constants    kappa = cos(pi/5), sigma = sin(pi/5), a_crit = 3 sigma kappa (1 + kappa)/2 (the critical area of the
+               paper), eps_N = a_crit - 1.237, eps_M = 0.008
+  area_I       an interval for the area of a triangle from intervals for its three sides (chart_intervals.py)
+  areamin_acute   area_I at the lower ends of the three side intervals: a lower bound of the area when the
+               triangle is nonobtuse (chart_intervals.py)
 """
 import sys, time, importlib, subprocess
 

@@ -4,6 +4,10 @@ Jobs of the release: mitm_calc_pent3_6D_postcluster, mitm_calc_pent3AB_postclust
 
 Where the code is (module.function in lib/; "<-" names the source of the release that is transcribed):
   every search step
+    claim         when the search ends in success: no central triangle of its family, with a peripheral two-contact
+                  triangle of its peripheral family glued along each key edge, has total area at most the target
+                  (engine.py states this in full). Key edges, target and the initial cap on the central area are in
+                  the table below
     driver        search_run.run; the data of the search is searches.SEARCH[name] (<- mitm-calcs.ml): a row of
                   searches.TABLE or searches_six.TABLE6, completed by searches.make or searches_six.make6;
                   it is run by engine.Engine, one round being Engine.step
@@ -20,6 +24,11 @@ Where the code is (module.function in lib/; "<-" names the source of the release
     calc_pent3AB_postcluster   5D     searches.never
     calc_pent3BC_postcluster   5D     searches.never
     calc_pent3AC_postcluster   5D     searches.never
+  search                         key edges  target (total area)        cap on the central area
+    calc_pent3_6D_postcluster    AB BC      3 a_crit + eps_M           a_crit + 2 eps_N + eps_M
+    calc_pent3AB_postcluster     BC AC      3 a_crit + eps_M           a_crit + 2 eps_N + eps_M
+    calc_pent3BC_postcluster     AB AC      3 a_crit + eps_M           a_crit + 2 eps_N + eps_M
+    calc_pent3AC_postcluster     AB BC      3 a_crit + eps_M           a_crit + 2 eps_N + eps_M
   central chart and its reconstruction:
     5D  one contact: searches.fill5 -> fillout.fillout5D (<- banana.ml: fillout5D)
     6D  no contact: searches_six.fill6 -> fillout.fillout6D (<- banana.ml: fillout6D)

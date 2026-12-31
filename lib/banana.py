@@ -7,7 +7,7 @@ that no contact has (theta', l) in the rectangle.  The release does not evaluate
 collects candidate points (corners inside the domain, crossings of the rectangle's sides with the boundary curves
 I to V, the ridge in box 0, two interior extrema) and returns the hull of theta_hpos at these points.  That the
 extrema of theta over the rectangle are among these candidates is, in the release's words, a mathematical
-contract; it is not proved in the release or here (banana_check.py checks every call instead).
+contract.  The paper proves it (Appendix A.3); it is not relied on here (banana_check.py checks every call instead).
 Transcribed: theta_hpos, the curves, the boxes, find_critical_points, critical_points_box, critical_points_banana,
 theta_banana, theta_banana_neg.  iloc, iarc from chart_intervals.py; arithmetic of fastiv.py.
 The square root in theta_hpos is cut at 0 (sqrt_h below).
