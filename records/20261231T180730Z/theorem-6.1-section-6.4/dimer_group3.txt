@@ -1,0 +1,38 @@
+Theorem 6.1 [thm:dimer-area], Section 6.4: dimer_group2, dimer_group3, dimer_group4.
+-- dimer_group3
+group3 pinw pinw 7245 finished 7s
+group3 tj3 lj1 79773 finished 24s
+group3 pinw lj1 39587 finished 31s
+group3 lj1 lj1 93501 finished 32s
+group3 lj1 pinw 52631 finished 32s
+group3 tj3 tj3 11869 finished 2s
+group3 lj2 pinw 49515 finished 67s
+group3 lj2 lj1 82993 finished 75s
+group3 tj3 pinw 134021 finished 92s
+group3 lj1 tj3 273107 finished 73s
+group3 pinw lj2 101449 finished 98s
+group3 tj3 lj2 149059 finished 112s
+K2 pinw lj2 55099 width 54s
+group3 lj2 tj3 90335 finished 73s
+group3 lj2 lj2 92199 finished 126s
+group3 pinw tj3 144037 finished 100s
+group3 lj1 lj2 421825 finished 281s
+   group3 (pinw, pinw)        nodes      7245  finished smallest width split 7.67e-05
+   group3 (lj1 , pinw)        nodes     52631  finished smallest width split 7.18e-05
+   group3 (lj2 , pinw)        nodes     49515  finished smallest width split 7.67e-05
+   group3 (tj3 , pinw)        nodes    134021  finished smallest width split 7.18e-05
+   group3 (pinw, lj1 )        nodes     39587  finished smallest width split 7.18e-05
+   group3 (lj1 , lj1 )        nodes     93501  finished smallest width split 3.83e-05
+   group3 (lj2 , lj1 )        nodes     82993  finished smallest width split 7.18e-05
+   group3 (tj3 , lj1 )        nodes     79773  finished smallest width split 3.83e-05
+   group3 (lj1 , lj2 )        nodes    421825  finished smallest width split 7.18e-05
+   group3 (tj3 , lj2 )        nodes    149059  finished smallest width split 7.18e-05
+   group3 (lj1 , tj3 )        nodes    273107  finished smallest width split 3.83e-05
+   group3 (tj3 , tj3 )        nodes     11869  finished smallest width split 3.83e-05
+   group3 (pinw, lj2 ) pseudo nodes    101449  finished smallest width split 7.67e-05
+   group3 (lj2 , lj2 ) pseudo nodes     92199  finished smallest width split 7.67e-05
+   group3 (pinw, tj3 ) pseudo nodes    144037  finished smallest width split 7.18e-05
+   group3 (lj2 , tj3 ) pseudo nodes     90335  finished smallest width split 7.18e-05
+   K2     (pinw, lj2 )        nodes     55099  width    smallest width split 1.75e-08  (control: must stop at width)
+   total nodes group3: 1823146
+RESULT: PASS  (dimer_group3, 289 s)

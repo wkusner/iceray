@@ -1,0 +1,10 @@
+Lemma 4.9 [lemma:172]: the bound 1.72.
+-- 17215
+   pinwheel17215                                      nodes      425  finished
+   pinwheel17215 (whole angle triangle)               nodes      425  finished
+   lj17215                                            nodes       95  finished
+   tj17215                                            nodes       23  finished
+   pint17215                                          nodes        1  finished
+   control: pinwheel17215 with side 1.80 for 1.7215   nodes     1187  width    (must stop at width)
+   control: lj17215 with side 2.10 and area 1.40      nodes      132  width    (must stop at width)
+RESULT: PASS  (17215, 1 s)

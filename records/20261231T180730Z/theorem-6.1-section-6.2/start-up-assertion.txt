@@ -1,0 +1,5 @@
+Theorem 6.1 [thm:dimer-area], Section 6.2 and Appendix A.7: dimer_group1.
+-- start-up-assertion
+   area(1.79, 1.79, 2 kappa) > a_crit                             1.29179306 > 1.29035805: True
+   control: area(1.72, 1.72, 2 kappa) > a_crit                    1.22797254 > 1.29035805: False  (must be False)
+RESULT: PASS  (start-up-assertion, 0 s)

@@ -1,0 +1,5 @@
+Lemma 5.4 [calc:pseudo-area] and Appendix B.4.3.
+-- pintab_area
+   pintab_area                                      nodes      639  finished: True
+   control: pintab_area, bound 1.60                 nodes      272  finished: False (must be False)
+RESULT: PASS  (pintab_area, 1 s)

@@ -1,0 +1,17 @@
+Theorem 6.1 [thm:dimer-area], Section 6.3 and Lemma 6.5 [lemma:squeeze-area].
+-- squeeze_sign
+   squeeze_sign_BA_BC  nodes   115663  finished  splits 57829  depth 32  accounting True
+      leaves: orientation 19; AC shorter than 2 kappa 1695; obtuse 64; area above a_crit + eps_N 16771; both contact signs 18481; A and C overlap 20804
+      nodes by rotation: [265, 115275, 89, 19, 15]
+   squeeze_sign_BA_CB  nodes    22933  finished  splits 11464  depth 30  accounting True
+      leaves: orientation 35; AC shorter than 2 kappa 760; obtuse 60; area above a_crit + eps_N 2983; both contact signs 2862; A and C overlap 4769
+      nodes by rotation: [22211, 601, 15, 21, 85]
+   squeeze_sign_AB_BC  nodes    40125  finished  splits 20060  depth 30  accounting True
+      leaves: orientation 28; AC shorter than 2 kappa 1432; obtuse 132; area above a_crit + eps_N 5320; both contact signs 5249; A and C overlap 7904
+      nodes by rotation: [81, 38741, 1293, 1, 9]
+   squeeze_sign_AB_CB  nodes     3199  finished  splits 1597  depth 20  accounting True
+      leaves: orientation 19; AC shorter than 2 kappa 178; obtuse 69; area above a_crit + eps_N 293; both contact signs 410; A and C overlap 633
+      nodes by rotation: [1855, 1147, 157, 25, 15]
+   control: BA_BC without the overlap alternative  nodes    76676  width (must stop at width)
+   control: BA_BC with the sign of p reversed      nodes      176  width (must stop at width)
+RESULT: PASS  (squeeze_sign, 18 s)

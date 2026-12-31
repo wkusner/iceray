@@ -1,0 +1,14 @@
+Theorem 6.1 [thm:dimer-area], Section 6.4: dimer_group2, dimer_group3, dimer_group4.
+-- dimer_group4
+K3 pinw lj2 85 width 0s
+group4 lj2 lj2 10543 finished 12s
+group4 lj2 tj3 24165 finished 18s
+group4 pinw lj2 164301 finished 210s
+group4 pinw tj3 1236789 finished 667s
+   group4 (pinw, lj2 )        nodes    164301  finished smallest width split 0.000153
+   group4 (lj2 , lj2 )        nodes     10543  finished smallest width split 0.00918
+   group4 (pinw, tj3 )        nodes   1236789  finished smallest width split 7.67e-05
+   group4 (lj2 , tj3 )        nodes     24165  finished smallest width split 0.00245
+   K3     (pinw, lj2 )        nodes        85  width    smallest width split 1.91e-08  (control: must stop at width)
+   total nodes group4: 1435798
+RESULT: PASS  (dimer_group4, 667 s)

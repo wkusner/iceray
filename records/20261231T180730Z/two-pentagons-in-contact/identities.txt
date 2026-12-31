@@ -1,0 +1,28 @@
+The enclosure theta_banana (two pentagons in contact, alternative coordinates).
+-- identities
+banana_identities.py -- exact identities behind theta_banana (SymPy 1.14.0, exact division modulo C^2 + S^2 = 1, K^2 + G^2 = 1)
+   PASS control fails    E1  det d(X,Y)/d(h,phi) = h
+   PASS control fails    E1' l^3 (l_h t_phi - l_phi t_h) = h l^2
+   PASS control fails    E2a l^2 t_h = kappa + cos phi
+   PASS control fails    E2b l l_h = h - sin phi
+   PASS control fails    E2c l^2 (1 - t_phi) = X
+   PASS control fails    E2d |c - p|^2 = kappa^2 + h^2
+   PASS control fails    E3  h = sigma: l^2 = 2 X (curve II)
+   PASS control fails    E3  h = 0: |c - p|^2 = kappa^2 (curve IV)
+   PASS control fails    E3  phi = -pi/5: kappa X - sigma Y = 2 kappa (curve I)
+   PASS control fails    E3  phi = +pi/5: kappa X + sigma Y = 2 kappa (curve III)
+   PASS control fails    E3  phi = 0: X = 1 + kappa (curve V)
+   PASS control fails    E4  r^2 + 4 sigma^2 - |c - q|^2 = 4 sigma (kappa cos(7pi/10 - phi) + h sin(7pi/10 - phi))
+   PASS control fails    E4  q - p = 2 sigma (cos 7pi/10, sin 7pi/10)
+   PASS control fails    E5  (h, phi) = (sigma, -pi/5): c = (2, 0), that is (t, l) = (0, 2)
+   PASS control fails    E5  (0, +pi/5): l^2 = ks^2, l cos t = ks cos(pi/5 - th_ks), l sin t = ks sin(pi/5 - th_ks)   [cos th_ks = 2 kappa/ks, sin th_ks = sigma/ks]
+   PASS control fails    E5  (0, -pi/5): the mirror image, (t, l) = (th_ks - pi/5, ks)
+   PASS control fails    E5  (sigma, +pi/5): c = 2 kappa (kappa, sigma), that is (t, l) = (pi/5, 2 kappa)
+   PASS control fails    E5  (0, 0): c = (1 + kappa, 0), that is (t, l) = (0, 1 + kappa)
+   PASS control fails    E5  (sigma, 0): c = (1 + kappa, sigma): l^2 = k1s^2 = 2 + 2 kappa, tan t = sigma/(1 + kappa)   [= tan(pi/10), half angle]
+   PASS control fails    E6  (c - p).(kappa, -sigma) - kappa = kappa (cos a - 1) - h sin a,  a = phi + pi/5   [= l cos(t + pi/5) - 2 kappa]
+   PASS control fails    E6  (c - p).(kappa, +sigma) - kappa = kappa (cos b - 1) - h sin b,  b = phi - pi/5   [= l cos(t - pi/5) - 2 kappa]
+   PASS control fails    E6  kappa (cos a - 1) - h sin a = -2 sin(a/2) (kappa sin(a/2) + h cos(a/2))   [here C, S stand for cos(a/2), sin(a/2)]
+   PASS control fails    E7  kappa^2 Y^2 - h^2 (X - 1)^2 = (kappa^2 - (X - 1)^2) r^2   [sign of phi for Y >= 0, X > 1: that of 1 + kappa - X]
+   (a sum of squares vanishes modulo the relations only if each term does, at the real points K = cos(pi/5), G = sin(pi/5))
+RESULT: PASS  (identities, 0 s)

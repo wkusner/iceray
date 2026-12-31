@@ -1,0 +1,43 @@
+Theorem 6.1 [thm:dimer-area], Section 6.6 and Appendix A.7 (stage 6).
+-- derivatives
+stage6.py -- replay of the stage-6 jobs (Arb, 64 bits).  Box: alpha in [0, 0.010000000000000002] or {0}, beta in [0.6183185307179585, 0.62831853071795873], x in [0.57778525229247302, 0.59778525229247326]
+
+== the 25 path jobs: nodes, finished, largest upper bound of the derivative over the accepted boxes
+   autodiff_path_0_0  pinw_apos    lj1bot       nodes     1  finished: True   derivative <= -0.294407
+   autodiff_path_0_1  pinw_apos    lj2bot_apos  nodes     3  finished: True   derivative <= -0.027337
+   autodiff_path_0_2  pinw_apos    lj2bot_a0    nodes     7  finished: True   derivative <= -0.009671
+   autodiff_path_0_3  pinw_apos    tj3bot_apos  nodes     1  finished: True   derivative <= -0.324135
+   autodiff_path_0_4  pinw_apos    tj3bot_a0    nodes     7  finished: True   derivative <= -0.009671
+   autodiff_path_1_0  pinw_a0      lj1bot       nodes     1  finished: True   derivative <= -0.331731
+   autodiff_path_1_1  pinw_a0      lj2bot_apos  nodes     3  finished: True   derivative <= -0.066558
+   autodiff_path_1_2  pinw_a0      lj2bot_a0    nodes     3  finished: True   derivative <= -0.008046
+   autodiff_path_1_3  pinw_a0      tj3bot_apos  nodes     1  finished: True   derivative <= -0.361459
+   autodiff_path_1_4  pinw_a0      tj3bot_a0    nodes     3  finished: True   derivative <= -0.008046
+   autodiff_path_2_0  lj1top_apos  lj1bot       nodes     1  finished: True   derivative <= -0.607308
+   autodiff_path_2_1  lj1top_apos  lj2bot_apos  nodes     1  finished: True   derivative <= -0.245852
+   autodiff_path_2_2  lj1top_apos  lj2bot_a0    nodes     1  finished: True   derivative <= -0.213237
+   autodiff_path_2_3  lj1top_apos  tj3bot_apos  nodes     1  finished: True   derivative <= -0.637035
+   autodiff_path_2_4  lj1top_apos  tj3bot_a0    nodes     1  finished: True   derivative <= -0.213237
+   autodiff_path_3_0  lj1top_a0    lj1bot       nodes     1  finished: True   derivative <= -0.302801
+   autodiff_path_3_1  lj1top_a0    lj2bot_apos  nodes     3  finished: True   derivative <= -0.037787
+   autodiff_path_3_2  lj1top_a0    lj2bot_a0    nodes     7  finished: True   derivative <= -0.038262
+   autodiff_path_3_3  lj1top_a0    tj3bot_apos  nodes     1  finished: True   derivative <= -0.332529
+   autodiff_path_3_4  lj1top_a0    tj3bot_a0    nodes     7  finished: True   derivative <= -0.038262
+   autodiff_path_4_0  lj2top       lj1bot       nodes     1  finished: True   derivative <= -0.296240
+   autodiff_path_4_1  lj2top       lj2bot_apos  nodes     3  finished: True   derivative <= -0.028865
+   autodiff_path_4_2  lj2top       lj2bot_a0    nodes     7  finished: True   derivative <= -0.018828
+   autodiff_path_4_3  lj2top       tj3bot_apos  nodes     1  finished: True   derivative <= -0.325968
+   autodiff_path_4_4  lj2top       tj3bot_a0    nodes     7  finished: True   derivative <= -0.018828
+   all 25: 73 nodes; derivative of the total area <= -0.008046 on every accepted box
+   control (path 0 0, all rates reversed): finished: False; stopped after 1 nodes at a box where the derivative is certainly positive: True
+
+== the two face jobs (beta = pi/5), box alpha in [0, 0.01] x x in [sigma - 0.01, sigma + 0.01]
+   autodiff_twist_lj2 nodes     1  finished: True   derivative <= -0.088455
+                      control (rate reversed): finished: False; certainly positive box found: True
+   face_lj1           nodes     1  finished: True   derivative <= -0.448517
+                      control (rate reversed): finished: False; certainly positive box found: True
+
+== autodiff_twist_lj1, box alpha' in [0, 0.01] x beta in [pi/5 - 0.01, pi/5 + 0.01] x x in [sigma - 0.01, sigma + 0.01]
+   nodes     1  finished: True   on every accepted box inside the domain x_a >= 0.783269  (sigma = 0.587785, 2 sigma = 1.17557)
+   control (x_a > 2 sigma - 0.001 in place of x_a > sigma): finished: False (must be False)
+RESULT: PASS  (derivatives, 0 s)

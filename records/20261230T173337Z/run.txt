@@ -1,0 +1,5 @@
+run 20261230T173337Z
+commit 6d20e2a2aef4d941a2261c1bb9005fb658fc95d3
+workers 8, jobs 6, niceness 12
+Linux 7.0.0-44-generic x86_64
+python 3.12.16, python-flint 0.9.0, sympy 1.14.0, numpy 2.5.4

@@ -1,0 +1,7 @@
+Lemma 5.4 [calc:pseudo-area] and Appendix B.4.3.
+-- small3C_area
+   small3C_area, LJ                                 nodes    22857  finished: True
+   small3C_area, TJ                                 nodes     1809  finished: True
+   small3C_area, pin-T                              nodes        1  finished: True
+   control: small3C_area, LJ, bound 1.40            nodes      132  finished: False (must be False)
+RESULT: PASS  (small3C_area, 28 s)

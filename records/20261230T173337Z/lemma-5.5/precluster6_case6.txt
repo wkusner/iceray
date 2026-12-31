@@ -1,0 +1,49 @@
+Lemma 5.5 [calc:pseudo-area3].
+-- precluster6_case6
+   search precluster6_case6, 8 worker(s); chart 5D, key edges AC BC, peripheral test init2Cps_precluster6
+i=0, w=0.50000, length(ccs)=7
+ length(ps)=255 maxkey=16 keysum=2466 phash=16
+   peripheral parts dropped: parent 0, empty 12, area 0, out of domain 57; bisections 0
+   central parts dropped: empty 2, area 0, out of domain 0, no key 0, total 0; bisections 0
+   table: 16 keys, 8 of them with a cut (sum 24); cuts under keys not in the table: 0
+i=1, w=0.25000, length(ccs)=28
+ length(ps)=1435 maxkey=36 keysum=20960 phash=45
+   peripheral parts dropped: parent 0, empty 1323, area 155, out of domain 1167; bisections 0
+   central parts dropped: empty 0, area 0, out of domain 0, no key 0, total 0; bisections 0
+   table: 45 keys, 27 of them with a cut (sum 72); cuts under keys not in the table: 0
+i=2, w=0.12500, length(ccs)=150
+ length(ps)=7979 maxkey=100 keysum=140770 phash=287
+   peripheral parts dropped: parent 0, empty 6084, area 49, out of domain 8848; bisections 0
+   central parts dropped: empty 208, area 90, out of domain 0, no key 0, total 0; bisections 0
+   table: 287 keys, 124 of them with a cut (sum 411); cuts under keys not in the table: 0
+i=3, w=0.06250, length(ccs)=1198
+ length(ps)=37332 maxkey=60 keysum=696976 phash=992
+   peripheral parts dropped: parent 0, empty 29514, area 0, out of domain 60818; bisections 0
+   central parts dropped: empty 2470, area 1114, out of domain 0, no key 18, total 0; bisections 0
+   table: 992 keys, 322 of them with a cut (sum 1314); cuts under keys not in the table: 0
+i=4, w=0.03125, length(ccs)=3622
+ length(ps)=152746 maxkey=60 keysum=2838068 phash=3197
+   peripheral parts dropped: parent 3435, empty 119765, area 3, out of domain 269838; bisections 0
+   central parts dropped: empty 17392, area 12257, out of domain 0, no key 2673, total 2392; bisections 0
+   table: 3197 keys, 530 of them with a cut (sum 3727); cuts under keys not in the table: 0
+i=5, w=0.01562, length(ccs)=4525
+ length(ps)=296417 maxkey=45 keysum=5529947 phash=6048
+   peripheral parts dropped: parent 96265, empty 198214, area 84237, out of domain 324828; bisections 0
+   central parts dropped: empty 38604, area 25798, out of domain 0, no key 38258, total 8719; bisections 0
+   table: 6048 keys, 906 of them with a cut (sum 6954); cuts under keys not in the table: 0
+i=6, w=0.00781, length(ccs)=6449
+ length(ps)=710182 maxkey=45 keysum=13382958 phash=7446
+   peripheral parts dropped: parent 204965, empty 314157, area 139147, out of domain 299746; bisections 0
+   central parts dropped: empty 40596, area 28922, out of domain 0, no key 58645, total 10188; bisections 0
+   table: 7446 keys, 1830 of them with a cut (sum 9276); cuts under keys not in the table: 0
+i=7, w=0.00391, length(ccs)=742
+ length(ps)=671359 maxkey=45 keysum=12773329 phash=10065
+   peripheral parts dropped: parent 608039, empty 408616, area 336712, out of domain 217601; bisections 0
+   central parts dropped: empty 36277, area 42421, out of domain 0, no key 96589, total 30339; bisections 0
+   table: 10065 keys, 1270 of them with a cut (sum 11335); cuts under keys not in the table: 0
+round 8, w=2^-9: no central record left (peripheral records 43516)
+   peripheral parts dropped: parent 656143, empty 106402, area 79014, out of domain 14524; bisections 0
+   central parts dropped: empty 5952, area 7307, out of domain 0, no key 10485, total 0; bisections 0
+   theta_banana: checked calls 871372, cells 341016096, calls needing the second subdivision 274412; calls widened beyond J + EPS: 0; empty answers not confirmed: 0; calls that hit the cell budget: 0; largest excess 0
+   SUCCESS after 9 rounds (last width 2^-9), 1534 s
+RESULT: PASS  (precluster6_case6, 1534 s)

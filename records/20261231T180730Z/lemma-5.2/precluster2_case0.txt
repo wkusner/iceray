@@ -1,0 +1,54 @@
+Lemma 5.2 [calc:pseudo2].
+-- precluster2_case0
+   search precluster2_case0, 8 worker(s); chart 2C, key edges AC, peripheral test init2Cps
+i=0, w=0.50000, length(ccs)=252
+ length(ps)=210 maxkey=16 keysum=2010 phash=16
+   peripheral parts dropped: parent 0, empty 12, area 0, out of domain 102; bisections 0
+   central parts dropped: empty 66, area 6, out of domain 0, no key 0, total 0; bisections 0
+   table: 16 keys, 16 of them with a cut (sum 32); cuts under keys not in the table: 0
+i=1, w=0.25000, length(ccs)=949
+ length(ps)=1145 maxkey=36 keysum=17517 phash=45
+   peripheral parts dropped: parent 0, empty 1135, area 160, out of domain 920; bisections 0
+   central parts dropped: empty 1959, area 262, out of domain 862, no key 0, total 0; bisections 0
+   table: 45 keys, 45 of them with a cut (sum 90); cuts under keys not in the table: 0
+i=2, w=0.12500, length(ccs)=3315
+ length(ps)=5923 maxkey=100 keysum=105960 phash=275
+   peripheral parts dropped: parent 0, empty 4401, area 135, out of domain 7861; bisections 0
+   central parts dropped: empty 6882, area 985, out of domain 4002, no key 0, total 0; bisections 0
+   table: 275 keys, 215 of them with a cut (sum 490); cuts under keys not in the table: 0
+i=3, w=0.06250, length(ccs)=16101
+ length(ps)=24180 maxkey=48 keysum=458148 phash=909
+   peripheral parts dropped: parent 0, empty 20021, area 2, out of domain 50565; bisections 0
+   central parts dropped: empty 23381, area 4392, out of domain 9057, no key 0, total 109; bisections 0
+   table: 909 keys, 753 of them with a cut (sum 1662); cuts under keys not in the table: 0
+i=4, w=0.03125, length(ccs)=61617
+ length(ps)=103070 maxkey=60 keysum=1938069 phash=2636
+   peripheral parts dropped: parent 224, empty 99835, area 6711, out of domain 173680; bisections 0
+   central parts dropped: empty 112183, area 25750, out of domain 38411, no key 10031, total 9624; bisections 0
+   table: 2636 keys, 1524 of them with a cut (sum 4160); cuts under keys not in the table: 0
+i=5, w=0.01562, length(ccs)=73392
+ length(ps)=368443 maxkey=45 keysum=6889287 phash=6384
+   peripheral parts dropped: parent 33505, empty 307516, area 103265, out of domain 333816; bisections 0
+   central parts dropped: empty 359223, area 144712, out of domain 118565, no key 183839, total 106141; bisections 0
+   table: 6384 keys, 1909 of them with a cut (sum 8293); cuts under keys not in the table: 0
+i=6, w=0.00781, length(ccs)=49299
+ length(ps)=533787 maxkey=45 keysum=10005154 phash=7207
+   peripheral parts dropped: parent 281680, empty 451101, area 145691, out of domain 257629; bisections 0
+   central parts dropped: empty 506666, area 204895, out of domain 127581, no key 183713, total 102118; bisections 0
+   table: 7207 keys, 1267 of them with a cut (sum 8474); cuts under keys not in the table: 0
+i=7, w=0.00391, length(ccs)=29376
+ length(ps)=904329 maxkey=45 keysum=16874049 phash=7085
+   peripheral parts dropped: parent 404278, empty 668211, area 247318, out of domain 252286; bisections 0
+   central parts dropped: empty 356796, area 140016, out of domain 69569, no key 110806, total 82221; bisections 0
+   table: 7085 keys, 934 of them with a cut (sum 8019); cuts under keys not in the table: 0
+i=8, w=0.00195, length(ccs)=3215
+ length(ps)=182455 maxkey=45 keysum=3331401 phash=4217
+   peripheral parts dropped: parent 805074, empty 948522, area 388192, out of domain 68911; bisections 0
+   central parts dropped: empty 190432, area 117499, out of domain 10857, no key 89714, total 58299; bisections 0
+   table: 4217 keys, 295 of them with a cut (sum 4512); cuts under keys not in the table: 0
+round 9, w=2^-10: no central record left (peripheral records 1142)
+   peripheral parts dropped: parent 178607, empty 45808, area 11611, out of domain 3007; bisections 0
+   central parts dropped: empty 27237, area 16077, out of domain 1238, no key 6652, total 236; bisections 0
+   theta_banana: checked calls 0, cells 0, calls needing the second subdivision 0; calls widened beyond J + EPS: 0; empty answers not confirmed: 0; calls that hit the cell budget: 0; largest excess 0
+   SUCCESS after 10 rounds (last width 2^-10), 1511 s
+RESULT: PASS  (precluster2_case0, 1511 s)

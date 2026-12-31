@@ -1,0 +1,5 @@
+Lemma 4.7 [lemma:delta]: triangles of type Delta.
+-- onedeltajmin
+   onedeltajmin                                       nodes       49  finished
+   control: onedeltajmin with 1.80 for 1.5            nodes       79  width    (must stop at width)
+RESULT: PASS  (onedeltajmin, 0 s)

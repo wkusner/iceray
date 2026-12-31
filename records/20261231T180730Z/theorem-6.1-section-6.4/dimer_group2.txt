@@ -1,0 +1,102 @@
+Theorem 6.1 [thm:dimer-area], Section 6.4: dimer_group2, dimer_group3, dimer_group4.
+-- dimer_group2
+group2 pint pint 49 finished 0s
+group2 pint tj1 47 finished 0s
+group2 pint pinw 85 finished 0s
+group2 pinw pint 61 finished 0s
+group2 pint tj2 71 finished 0s
+group2 pint tj3 95 finished 0s
+group2 pint lj3 151 finished 0s
+group2 pint lj1 249 finished 0s
+group2 pint lj2 217 finished 0s
+group2 lj2 pint 249 finished 0s
+group2 lj1 pint 8645 finished 1s
+group2 lj2 tj1 1573 finished 1s
+group2 lj2 tj2 933 finished 1s
+group2 lj3 pint 2489 finished 0s
+group2 pinw tj2 5073 finished 6s
+group2 lj2 lj3 12265 finished 8s
+group2 lj1 tj2 20245 finished 12s
+group2 lj1 tj1 63237 finished 12s
+group2 lj3 tj1 34229 finished 7s
+group2 lj3 pinw 37021 finished 19s
+group2 lj3 lj1 64893 finished 17s
+group2 lj3 tj2 10141 finished 6s
+group2 tj1 pint 34901 finished 3s
+group2 lj1 lj3 100079 finished 30s
+group2 lj3 lj3 97161 finished 24s
+group2 lj3 tj3 58871 finished 15s
+group2 tj1 tj1 34901 finished 3s
+group2 tj1 tj2 34901 finished 3s
+group2 tj1 lj3 66893 finished 8s
+group2 tj2 pint 67 finished 0s
+group2 tj1 tj3 34901 finished 3s
+group2 tj2 pinw 2067 finished 3s
+group2 tj2 lj2 1757 finished 2s
+group2 tj2 lj1 2819 finished 4s
+group2 tj2 tj1 43 finished 0s
+group2 tj2 tj2 99 finished 0s
+group2 tj2 tj3 159 finished 0s
+group2 tj3 pint 195 finished 0s
+group2 tj2 lj3 1687 finished 2s
+group2 tj3 tj1 163 finished 0s
+group2 tj3 tj2 235 finished 0s
+K1 pinw lj1 85 width 0s
+group2 tj3 lj3 10919 finished 3s
+group2 tj1 lj1 173495 finished 28s
+group2 pinw lj3 69419 finished 58s
+group2 tj1 pinw 189421 finished 58s
+group2 lj3 lj2 178259 finished 115s
+group2 tj1 lj2 243915 finished 101s
+group2 pinw tj1 433507 finished 267s
+   group2 (pint, pint)        nodes        49  finished smallest width split 0.628
+   group2 (pint, pinw)        nodes        85  finished smallest width split 0.588
+   group2 (pint, lj1 )        nodes       249  finished smallest width split 0.147
+   group2 (pint, lj2 )        nodes       217  finished smallest width split 0.157
+   group2 (pint, lj3 )        nodes       151  finished smallest width split 0.157
+   group2 (pint, tj1 )        nodes        47  finished smallest width split 0.628
+   group2 (pint, tj2 )        nodes        71  finished smallest width split 0.314
+   group2 (pint, tj3 )        nodes        95  finished smallest width split 0.157
+   group2 (pinw, pint)        nodes        61  finished smallest width split 0.588
+   group2 (pinw, lj3 )        nodes     69419  finished smallest width split 0.00491
+   group2 (pinw, tj1 )        nodes    433507  finished smallest width split 0.00918
+   group2 (pinw, tj2 )        nodes      5073  finished smallest width split 0.00982
+   group2 (lj1 , pint)        nodes      8645  finished smallest width split 0.0785
+   group2 (lj1 , lj3 )        nodes    100079  finished smallest width split 0.0184
+   group2 (lj1 , tj1 )        nodes     63237  finished smallest width split 0.0196
+   group2 (lj1 , tj2 )        nodes     20245  finished smallest width split 0.0393
+   group2 (lj2 , pint)        nodes       249  finished smallest width split 0.157
+   group2 (lj2 , lj3 )        nodes     12265  finished smallest width split 0.0196
+   group2 (lj2 , tj1 )        nodes      1573  finished smallest width split 0.0735
+   group2 (lj2 , tj2 )        nodes       933  finished smallest width split 0.0367
+   group2 (lj3 , pint)        nodes      2489  finished smallest width split 0.157
+   group2 (lj3 , pinw)        nodes     37021  finished smallest width split 0.0184
+   group2 (lj3 , lj1 )        nodes     64893  finished smallest width split 0.0196
+   group2 (lj3 , lj2 )        nodes    178259  finished smallest width split 0.0184
+   group2 (lj3 , lj3 )        nodes     97161  finished smallest width split 0.0196
+   group2 (lj3 , tj1 )        nodes     34229  finished smallest width split 0.0196
+   group2 (lj3 , tj2 )        nodes     10141  finished smallest width split 0.0393
+   group2 (lj3 , tj3 )        nodes     58871  finished smallest width split 0.0184
+   group2 (tj1 , pint)        nodes     34901  finished smallest width split 0.0393
+   group2 (tj1 , pinw)        nodes    189421  finished smallest width split 0.0196
+   group2 (tj1 , lj1 )        nodes    173495  finished smallest width split 0.0196
+   group2 (tj1 , lj2 )        nodes    243915  finished smallest width split 0.0196
+   group2 (tj1 , lj3 )        nodes     66893  finished smallest width split 0.0196
+   group2 (tj1 , tj1 )        nodes     34901  finished smallest width split 0.0393
+   group2 (tj1 , tj2 )        nodes     34901  finished smallest width split 0.0393
+   group2 (tj1 , tj3 )        nodes     34901  finished smallest width split 0.0393
+   group2 (tj2 , pint)        nodes        67  finished smallest width split 0.314
+   group2 (tj2 , pinw)        nodes      2067  finished smallest width split 0.0196
+   group2 (tj2 , lj1 )        nodes      2819  finished smallest width split 0.0393
+   group2 (tj2 , lj2 )        nodes      1757  finished smallest width split 0.0367
+   group2 (tj2 , lj3 )        nodes      1687  finished smallest width split 0.0393
+   group2 (tj2 , tj1 )        nodes        43  finished smallest width split 0.628
+   group2 (tj2 , tj2 )        nodes        99  finished smallest width split 0.314
+   group2 (tj2 , tj3 )        nodes       159  finished smallest width split 0.147
+   group2 (tj3 , pint)        nodes       195  finished smallest width split 0.294
+   group2 (tj3 , lj3 )        nodes     10919  finished smallest width split 0.0393
+   group2 (tj3 , tj1 )        nodes       163  finished smallest width split 0.588
+   group2 (tj3 , tj2 )        nodes       235  finished smallest width split 0.157
+   K1     (pinw, lj1 )        nodes        85  width    smallest width split 1.91e-08  (control: must stop at width)
+   total nodes group2: 2032852
+RESULT: PASS  (dimer_group2, 268 s)

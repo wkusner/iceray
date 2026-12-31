@@ -1,0 +1,5 @@
+Lemma 4.9 [lemma:172]: the bound 1.72.
+-- onedeltajmin
+   onedeltajmin                                       nodes       49  finished
+   control: onedeltajmin with 1.80 for 1.5            nodes       79  width    (must stop at width)
+RESULT: PASS  (onedeltajmin, 0 s)

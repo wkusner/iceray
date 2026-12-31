@@ -1,0 +1,9 @@
+The enclosure theta_banana (two pentagons in contact, alternative coordinates).
+-- contact-domain
+banana_domain.py -- identities for the description of the contact domain by columns (SymPy 1.14.0)
+   PASS control fails  F1  kappa - cos t cos(t + pi/5) = (kappa - cos(2t + pi/5))/2
+   PASS control fails  F2  t = (phi + pi/5)/2 on curve II
+   PASS control fails  F3  X Y' - Y X' = 2 kappa along line I
+   NUMERICAL (not a proof): definition of D against the column description at 319890 points (63589 in D): disagreements 0 (must be 0)
+   control (curve I in place of II in the middle column): disagreements 5097 of 319890 (must be > 0)
+RESULT: PASS  (contact-domain, 1 s)

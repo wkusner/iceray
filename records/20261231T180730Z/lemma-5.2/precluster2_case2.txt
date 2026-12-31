@@ -1,0 +1,54 @@
+Lemma 5.2 [calc:pseudo2].
+-- precluster2_case2
+   search precluster2_case2, 8 worker(s); chart 5D, key edges AB, peripheral test init2Cps
+i=0, w=0.50000, length(ccs)=7
+ length(ps)=210 maxkey=16 keysum=2010 phash=16
+   peripheral parts dropped: parent 0, empty 12, area 0, out of domain 102; bisections 0
+   central parts dropped: empty 2, area 0, out of domain 0, no key 0, total 0; bisections 0
+   table: 16 keys, 4 of them with a cut (sum 20); cuts under keys not in the table: 0
+i=1, w=0.25000, length(ccs)=28
+ length(ps)=1145 maxkey=36 keysum=17517 phash=45
+   peripheral parts dropped: parent 0, empty 1135, area 296, out of domain 784; bisections 0
+   central parts dropped: empty 0, area 0, out of domain 0, no key 0, total 0; bisections 0
+   table: 45 keys, 18 of them with a cut (sum 63); cuts under keys not in the table: 0
+i=2, w=0.12500, length(ccs)=197
+ length(ps)=5923 maxkey=100 keysum=105960 phash=275
+   peripheral parts dropped: parent 0, empty 4401, area 867, out of domain 7129; bisections 0
+   central parts dropped: empty 210, area 0, out of domain 41, no key 0, total 0; bisections 0
+   table: 275 keys, 56 of them with a cut (sum 331); cuts under keys not in the table: 0
+i=3, w=0.06250, length(ccs)=1138
+ length(ps)=24045 maxkey=48 keysum=455624 phash=900
+   peripheral parts dropped: parent 74, empty 19873, area 413, out of domain 49253; bisections 0
+   central parts dropped: empty 4146, area 0, out of domain 1020, no key 0, total 0; bisections 0
+   table: 900 keys, 103 of them with a cut (sum 1003); cuts under keys not in the table: 0
+i=4, w=0.03125, length(ccs)=3662
+ length(ps)=81914 maxkey=60 keysum=1537590 phash=2353
+   peripheral parts dropped: parent 4255, empty 77737, area 10921, out of domain 146068; bisections 0
+   central parts dropped: empty 22545, area 969, out of domain 8045, no key 720, total 475; bisections 0
+   table: 2353 keys, 281 of them with a cut (sum 2634); cuts under keys not in the table: 0
+i=5, w=0.01562, length(ccs)=4415
+ length(ps)=130629 maxkey=45 keysum=2392591 phash=3671
+   peripheral parts dropped: parent 54037, empty 138311, area 43023, out of domain 134069; bisections 0
+   central parts dropped: empty 63562, area 7683, out of domain 27774, no key 9528, total 4222; bisections 0
+   table: 3671 keys, 412 of them with a cut (sum 4083); cuts under keys not in the table: 0
+i=6, w=0.00781, length(ccs)=2506
+ length(ps)=254540 maxkey=45 keysum=4678581 phash=4874
+   peripheral parts dropped: parent 81967, empty 265257, area 108433, out of domain 150362; bisections 0
+   central parts dropped: empty 79169, area 19669, out of domain 24794, no key 9601, total 5541; bisections 0
+   table: 4874 keys, 248 of them with a cut (sum 5122); cuts under keys not in the table: 0
+i=7, w=0.00391, length(ccs)=1302
+ length(ps)=253250 maxkey=45 keysum=4642523 phash=2693
+   peripheral parts dropped: parent 197957, empty 368789, area 208006, out of domain 75283; bisections 0
+   central parts dropped: empty 38557, area 9647, out of domain 18278, no key 5723, total 6685; bisections 0
+   table: 2693 keys, 237 of them with a cut (sum 2930); cuts under keys not in the table: 0
+i=8, w=0.00195, length(ccs)=81
+ length(ps)=27317 maxkey=45 keysum=493073 phash=1472
+   peripheral parts dropped: parent 236931, empty 157598, area 57980, out of domain 18209; bisections 0
+   central parts dropped: empty 25682, area 5985, out of domain 5524, no key 2890, total 1502; bisections 0
+   table: 1472 keys, 37 of them with a cut (sum 1509); cuts under keys not in the table: 0
+round 9, w=2^-10: no central record left (peripheral records 85)
+   peripheral parts dropped: parent 26591, empty 9421, area 2034, out of domain 76; bisections 0
+   central parts dropped: empty 2090, area 351, out of domain 44, no key 107, total 0; bisections 0
+   theta_banana: checked calls 691694, cells 175384880, calls needing the second subdivision 162564; calls widened beyond J + EPS: 0; empty answers not confirmed: 0; calls that hit the cell budget: 0; largest excess 0
+   SUCCESS after 10 rounds (last width 2^-10), 1040 s
+RESULT: PASS  (precluster2_case2, 1040 s)

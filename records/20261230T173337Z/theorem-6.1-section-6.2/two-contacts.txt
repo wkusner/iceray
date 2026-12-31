@@ -1,0 +1,13 @@
+Theorem 6.1 [thm:dimer-area], Section 6.2 and Appendix A.7: dimer_group1.
+-- two-contacts
+   one_iso2C  slider     flags (False, True)    nodes     4523  finished
+   one_iso2C  slider     flags (False, False)   nodes      951  finished
+   one_iso2C  midpointer flags (False, True)    nodes     1277  finished
+   one_iso2C  midpointer flags (False, False)   nodes      403  finished
+   one_iso2C' slider     flags (False, True)    nodes      531  finished
+   one_iso2C' slider     flags (True, True)     nodes      291  finished
+   one_iso2C' midpointer flags (False, True)    nodes      429  finished
+   one_iso2C' midpointer flags (True, True)     nodes      175  finished
+   control: one_iso2C midpointer (False, True) without theta_ABC > 0         nodes     2952  width (must stop at width)
+   control: one_iso2C' midpointer (False, True) without the area alternative nodes     2932  width (must stop at width)
+RESULT: PASS  (two-contacts, 10 s)

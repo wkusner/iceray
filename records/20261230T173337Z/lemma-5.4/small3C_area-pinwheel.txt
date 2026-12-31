@@ -1,0 +1,6 @@
+Lemma 5.4 [calc:pseudo-area] and Appendix B.4.3.
+-- small3C_area-pinwheel
+   small3C_area, pinwheel                           nodes    26377  finished: True
+   small3C_area, pinwheel (whole angle triangle)    nodes   113107  finished: True
+   control: small3C_area, pinwheel, bound 1.27      nodes     6402  finished: False (must be False)
+RESULT: PASS  (small3C_area-pinwheel, 155 s)

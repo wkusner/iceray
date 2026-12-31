@@ -1,0 +1,4 @@
+Lemma 5.14 [calc:large].
+-- start-up-assertion
+   area(1.72, 1.8, 1.8) > a_crit + eps_N + eps_M                  1.35988817 > 1.35171610: True
+RESULT: PASS  (start-up-assertion, 0 s)

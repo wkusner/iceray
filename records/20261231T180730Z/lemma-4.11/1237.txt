@@ -1,0 +1,11 @@
+Lemma 4.11 [lemma:a0]: the bound 1.237.
+-- 1237
+   pinwheel1237                                       nodes     4539  finished
+   pinwheel1237 (whole angle triangle)                nodes    10185  finished
+   lj1237                                             nodes     6297  finished
+   tj1237                                             nodes     1393  finished
+   pint1237                                           nodes        1  finished
+   control: lj1237 with 1.30 for 1.237                nodes      132  width    (must stop at width)
+   control: tj1237 with 1.40 for 1.237                nodes      335  width    (must stop at width)
+   control: pint1237 with 1.40 for 1.237              nodes      126  width    (must stop at width)
+RESULT: PASS  (1237, 7 s)

@@ -1,0 +1,9 @@
+Theorem 6.1 [thm:dimer-area], Section 6.2 and Appendix A.7: dimer_group1.
+-- three-contacts
+   one_pinwheelx                                    nodes      135  finished: True
+   one_ljx                                          nodes     1033  finished: True
+   one_tjx                                          nodes      619  finished: True
+   one_pintx                                        nodes      219  finished: True
+   control: one_ljx without the area alternative    nodes       98  finished: False (must be False)
+   control: one_pintx without the area alternative  nodes      217  finished: False (must be False)
+RESULT: PASS  (three-contacts, 3 s)

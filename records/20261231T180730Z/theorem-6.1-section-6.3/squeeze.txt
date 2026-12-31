@@ -1,0 +1,7 @@
+Theorem 6.1 [thm:dimer-area], Section 6.3 and Lemma 6.5 [lemma:squeeze-area].
+-- squeeze
+   squeeze, preliminary inequality kappa sqrt(2.32^2 - 4 kappa^2) > a_crit + eps_N: True
+   squeeze                                      nodes    17747  finished
+   control: squeeze without the area alternative                             nodes     2333  width (must stop at width)
+   control: squeeze with 2 d_AC in the third test                            nodes      111  width (must stop at width)
+RESULT: PASS  (squeeze, 16 s)

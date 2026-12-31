@@ -1,0 +1,194 @@
+The checks of the release's Mathematica suite, without Mathematica.
+-- suite
+Foundations
+  yes  G^2 = 5 exactly and G > 0 (certified): G = sqrt(5)
+  yes  exact kappa, sigma name cos(pi/5), sin(pi/5): certified enclosures overlap
+Checks of the suite: 161 in 6 sections; reproduced here: 161
+  not reproduced: none;  reproduced but not in the suite: none
+
+[constants] 16 checks
+  agrees    constants.kappa-radical                      EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds
+  agrees    constants.sigma-radical                      EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds; sigma^2 = (10-2 sqrt5)/16 exactly; sigma > 0 and 10-2 sqrt5 > 0 certified
+  agrees    constants.acrit-radical                      EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds; a_crit^2 = 45(5+2 sqrt5)/256 exactly; both sides positive (certified)
+  agrees    constants.density                            EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds
+  agrees    constants.pentagon-area                      EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds
+  agrees    constants.pythagorean                        EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds
+  agrees    constants.golden-ratio                       EXACT   Section 1 [sec:intro]                  EXACT-Qw  identity holds
+  agrees    rounding.density                             EXACT   Section 1 [sec:intro]                  ARB       |x - 0.921311| < 5e-07: margin > 1.74e-07
+  agrees    rounding.kappa                               EXACT   Section 1 [sec:intro]                  ARB       |x - 0.809| < 0.0005: margin > 0.000483
+  agrees    rounding.sigma                               EXACT   Section 1 [sec:intro]                  ARB       |x - 0.5878| < 5e-05: margin > 3.53e-05
+  agrees    rounding.acrit                               EXACT   Section 1 [sec:intro]                  ARB       |x - 1.29036| < 5e-06: margin > 3.05e-06
+  agrees    rounding.epsilonN                            EXACT   Equation 2.1 [eqn:epsN]                ARB       |x - 0.05336| < 5e-06: margin > 3.05e-06
+  agrees    constants.corrections-ordered                EXACT   Equation 2.2 [eqn:epsM]                ARB       margin > 0.0453581; and eps_M = 1/125 > 0 exactly
+  agrees    constants.midpointer-rounded                 EXACT   Lemma 4.8 [lemma:mid-172]              ARB       |x - 1.72149| < 5e-06: margin > 4.32e-06
+  agrees    constants.sqrt8-kappa-rounded                EXACT   Lemma 4.2 [lemma:right]                ARB       |x - 2.288| < 0.0005: margin > 0.000254
+  agrees    constants.rational-inputs                    EXACT   Equation 2.2 [eqn:epsM]                EXACT-Q   a_min = 1237/1000 and eps_M = 8/1000 = 1/125 are exact rationals here
+
+[triangle-bounds] 45 checks
+  agrees    bound.lemma21                                EXACT   Lemma 4.1 [lemma:21]                   ARB       margin > 0.00226572
+  agrees    bound.right-gap                              EXACT   Lemma 4.2 [lemma:right]                ARB       margin > 0.188246
+  agrees    bound.midpointer                             EXACT   Lemma 4.8 [lemma:mid-172]              ARB       margin > 0.00148932
+  agrees    bound.pseudo3                                EXACT   Lemma 5.3 [calc:pseudo3]               ARB       margin > 0.0161721
+  agrees    bound.pseudo-table-111                       EXACT   Lemma 8.3 [lemma:pd-nra-dimer]         ARB       margin > 0.000603104
+  agrees    bound.pseudo-table-110                       EXACT   Lemma 8.3 [lemma:pd-nra-dimer]         ARB       margin > 0.000530121
+  agrees    bound.pseudo-table-100                       EXACT   Lemma 8.3 [lemma:pd-nra-dimer]         ARB       margin > 0.00480987
+  agrees    bound.pseudo-table-11min                     EXACT   Lemma 8.3 [lemma:pd-nra-dimer]         ARB       margin > 0.00249788
+  agrees    bound.obtuse-neighbor                        EXACT   Lemma 8.13 [lemma:Nb]                  ARB       margin > 0.045189
+  agrees    bound.two-nonobtuse                          EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0723034
+  agrees    bound.two-mcorrections                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.082547
+  agrees    bound.three-m                                EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0352451
+  agrees    bound.obtuse-adjacent                        EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.185638
+  agrees    bound.obtuse-case1-circle                    EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.445985
+  agrees    bound.obtuse-case1-right-boundary            EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0255886
+  agrees    bound.obtuse-case1-shared-chord              EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.527048
+  agrees    bound.case2-central                          EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.00166671
+  agrees    bound.case2-central-charged                  EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0402613
+  agrees    bound.case2-small-radius                     EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0157755
+  agrees    bound.case2-small-radius-charged             EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.00362437
+  agrees    bound.case2-total-small                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0189258
+  agrees    bound.obtuse-minimum                         EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.000507302
+  agrees    bound.case2-large-radius-central             EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.00921325
+  agrees    bound.case2-total-large                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.208136
+  agrees    bound.case3-equilateral                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.000483942
+  agrees    bound.case3-large-radius-central             EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.277175
+  agrees    bound.case3-total-small                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0252195
+  agrees    bound.case3-total-large                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0224195
+  agrees    bound.case5-center                           EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.00682037
+  agrees    bound.case5-total                            EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.248136
+  agrees    bound.nonobtuse-two                          EXACT   Section 10 [sec:nonobtuse]             ARB       margin > 0.000172071
+  agrees    bound.pseudo-area3-right                     EXACT   Section B.4.4 [sec:pseudo-area3]       ARB       margin > 0.0511564
+  agrees    bound.pseudo1-preparation                    EXACT   Section B.4.1 [sec:pseudo1]            ARB       margin > 0.0161721
+  agrees    bound.large-right-exclusion                  EXACT   Section B.4.6 [sec:large]              ARB       margin > 0.0397931
+  agrees    bound.squeeze-side-cut                       EXACT   Lemma 6.5 [lemma:squeeze-area]         ARB       margin > 0.00138651
+  agrees    bound.pent3-unshared-cut                     EXACT   Lemma 5.11 [calc:pent3]                ARB       margin > 0.00107656
+  agrees    bound.C013-cap-below-epsN                    EXACT   Lemma 5.5 [calc:pseudo-area3]          ARB       margin > 0.0373581
+  agrees    bound.BXZBPJW-stronger-cut                   EXACT   Lemma 5.4 [calc:pseudo-area]           EXACT-Q   identity holds; (2 a_crit - 7/1000) - (2 a_crit - eps_M) = 1/1000 > 0; a_crit cancels
+  agrees    triangle.pythagorean.3                       EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; 16 area^2 = 576 = 16*6^2
+  agrees    triangle.pythagorean.5                       EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; 16 area^2 = 14400 = 16*30^2
+  agrees    triangle.pythagorean.8                       EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; 16 area^2 = 57600 = 16*60^2
+  agrees    triangle.pythagorean.7                       EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; 16 area^2 = 112896 = 16*84^2
+  agrees    triangle.nonobtuse-equilateral               EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; radicand 48 = 16*3, so area = sqrt(3)
+  agrees    triangle.area-permutations                   EXACT   Section 4 [sec:area]                   EXACT-Q   identity holds; the radicand is symmetric; all six orders give 135
+  agrees    triangle.radius345                           EXACT   Section 9 [sec:obtuse]                 EXACT-Q   identity holds; Heron(3,4,5) = 6 exactly (radicand 576)
+
+[obtuse-endpoints] 27 checks
+  agrees    quadrilateral.cyclic.0                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0373179
+  agrees    quadrilateral.cyclic.1                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0651112
+  agrees    quadrilateral.cyclic.2                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0955863
+  agrees    quadrilateral.cyclic.3                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.128658
+  agrees    quadrilateral.cyclic.4                       EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.164252
+  agrees    quadrilateral.right-nonempty.0               EXACT   Section 9 [sec:obtuse]                 EXACT-Qw  1 right arrangements (sum of squared legs <= sum of the other two squared); 1 exact ties; other signs certified
+  agrees    quadrilateral.right-nonempty.1               EXACT   Section 9 [sec:obtuse]                 EXACT-Qw  2 right arrangements (sum of squared legs <= sum of the other two squared); 0 exact ties; other signs certified
+  agrees    quadrilateral.right-nonempty.2               EXACT   Section 9 [sec:obtuse]                 EXACT-Qw  5 right arrangements (sum of squared legs <= sum of the other two squared); 4 exact ties; other signs certified
+  agrees    quadrilateral.right-nonempty.3               EXACT   Section 9 [sec:obtuse]                 EXACT-Qw  2 right arrangements (sum of squared legs <= sum of the other two squared); 0 exact ties; other signs certified
+  agrees    quadrilateral.right-nonempty.4               EXACT   Section 9 [sec:obtuse]                 EXACT-Qw  1 right arrangements (sum of squared legs <= sum of the other two squared); 1 exact ties; other signs certified
+  agrees    quadrilateral.right.0.1                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0373179
+  agrees    quadrilateral.right.1.1                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0638479
+  agrees    quadrilateral.right.1.2                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0638479
+  agrees    quadrilateral.right.2.1                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0955863
+  agrees    quadrilateral.right.2.2                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0955863
+  agrees    quadrilateral.right.2.3                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0955863
+  agrees    quadrilateral.right.2.4                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0955863
+  agrees    quadrilateral.right.2.5                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0909623
+  agrees    quadrilateral.right.3.1                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.127469
+  agrees    quadrilateral.right.3.2                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.127469
+  agrees    quadrilateral.right.4.1                      EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.164252
+  agrees    case4.cell-lower-bound.1                     EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.0823606
+  agrees    case4.cell-lower-bound.2                     EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.19846
+  agrees    case4.cell-lower-bound.3                     EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.269676
+  agrees    case4.cell-lower-bound.4                     EXACT   Section 9 [sec:obtuse]                 ARB       margin > 0.270199
+  agrees    trapezoid.second-derivative                  EXACT   Section 9 [sec:obtuse]                 EXACT-S   d^2/dt^2[(b+t) sqrt(a^2-t^2)] = -(b a^2 + 3 a^2 t - 2 t^3)/(a^2-t^2)^(3/2), identity in Q(a,b,t)[S]
+  agrees    trapezoid.radius-derivative                  EXACT   Section 9 [sec:obtuse]                 EXACT-Q   d/dt[a^2(a^2+b^2+2bt)/(4(a^2-t^2))] = a^2(b+t)(a^2+bt)/(2(a^2-t^2)^2), identity in Q(a,b,t)
+
+[gamma] 35 checks
+  agrees    Gamma.diagonal-determinant                   EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.first-triangle                         EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.second-triangle                        EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.sum                                    EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.stationary                             EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.second-derivative                      EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.strict-convexity                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 1.17557
+  agrees    Gamma.symmetry                               EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    pinwheel.slice-stationary-parameter          EXACT   Lemma 4.11 [lemma:a0]                  EXACT-Qw  identity holds
+  agrees    pinwheel.parameter-rounding                  EXACT   Lemma 4.11 [lemma:a0]                  ARB       |(1-kappa)/(2 sigma) - 0.16246| < 1/200000: margin > 4.85e-06
+  agrees    pinwheel.slice-area-rounding                 EXACT   Lemma 4.11 [lemma:a0]                  ARB       |B(x*)/2 - 1.23719| < 1/200000: margin > 2.63e-06
+  agrees    Gamma.Heron-factor                           EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.positive-root-discriminant             EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds; so disc(B) < 0 and B > 0 since sigma > 0
+  agrees    Gamma.raw-centered-identity                  EXACT   Section A.7 [sec:shared]               EXACT-Qw  identity holds
+  agrees    Gamma.unique-minimum.-10                     EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.87785e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-9                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 4.76106e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-8                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 3.76183e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-7                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.88015e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-6                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.11603e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-5                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 1.46946e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-4                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 9.40456e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-3                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.29007e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-2                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.35114e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.-1                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.87785e-07; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.0                       EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    Gamma.unique-minimum.1                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.87785e-07; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.2                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.35114e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.3                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.29007e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.4                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 9.40456e-06; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.5                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 1.46946e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.6                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.11603e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.7                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 2.88015e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.8                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 3.76183e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.9                       EXACT   Section 6.5 [sec:gamma]                ARB       margin > 4.76106e-05; GammaArea(t) - 2 a_crit = sigma t^2
+  agrees    Gamma.unique-minimum.10                      EXACT   Section 6.5 [sec:gamma]                ARB       margin > 5.87785e-05; GammaArea(t) - 2 a_crit = sigma t^2
+
+[contact-identities] 8 checks
+  agrees    contact.slider-length                        EXACT   Section A [sec:coords]                 EXACT-Qw  identity holds
+  agrees    contact.midpointer-length                    EXACT   Section A [sec:coords]                 EXACT-Qw  identity holds; this is the contact at alpha = pi/5 (the shear contact of Gamma), not the paper's midpointer contact
+  agrees    contact.reflection                           EXACT   Section A [sec:coords]                 EXACT-Qw  identity holds
+  agrees    contact.midpoint-value                       EXACT   Lemma 4.8 [lemma:mid-172]              EXACT-Qw  identity holds; equal radicands, so equal square roots
+  agrees    contact.iceray-short-edge                    EXACT   Section 6.5 [sec:gamma]                EXACT-Qw  identity holds
+  agrees    contact.iceray-unequal-boundary-edges        EXACT   Corollary 2.16 [cor:equal]             ARB       margin > 0.0631769
+  agrees    area.squared-sides-Heron                     EXACT   Section A [sec:coords]                 EXACT-Q   identity holds; polynomial identity in Q[a,b,c]
+  agrees    area.determinant345                          EXACT   Section A [sec:coords]                 EXACT-Q   identity holds; det/2 = 6; Heron(3,4,5) = sqrt(576)/4 = 6
+
+[diagnostics] 30 checks
+  agrees    diagnostic.area-determinant.1                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.2                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.3                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.4                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.5                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.6                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.7                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.8                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.9                NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.10               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.11               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.12               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.13               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.14               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.15               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.16               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.17               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.18               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.19               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.area-determinant.20               NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity 16 Heron^2 = (2 det/2)^2 proved in Q[x1..y3]; sample at a random rational triangle agrees to 1e-40
+  agrees    diagnostic.rigid-area.1                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.2                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.3                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.4                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.5                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.6                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.7                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.8                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.9                      NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+  agrees    diagnostic.rigid-area.10                     NUMERIC Section A [sec:coords]                 EXACT-Q + sample identity det(R p, R q) = (c^2 + s^2) det(p, q) proved in Q[...]; with c^2 + s^2 = 1; sample agrees to 1e-40
+
+Cross-checks
+  yes  Gamma: in each of the release's shared charts pinw, LJ1, LJ2, TJ3 at (alpha_bar, beta_bar, x_bar) = (0, pi/5, sigma + t) the triangle has area a_crit + t/4 + sigma t^2/2 (the suite's first triangle), and with x_bar = sigma - t (the second triangle, pairing rule) the dimer has area 2 a_crit + sigma t^2 (exact, independent construction tricontact.G)
+       sh_pinwheel: +t/4 True, -t/4 False, dimer True; sh_lj1: +t/4 True, -t/4 False, dimer True; sh_lj2: +t/4 True, -t/4 False, dimer True; sh_tj3: +t/4 True, -t/4 False, dimer True
+  yes  Gamma: the suite's hard-coded centres (A, B, C) have the same squared side lengths as the LJ2 chart's triangle (exact): congruent
+  yes  pinwheel slice: the suite's three squared sides {4k^2+x^2, 4k^2+x^2/(4k^2), (1+k)^2+(s-x)^2} are the squared pair lengths of the release's pinwheel chart at alpha = beta = 0, x_gamma = x (exact; pair length by the formula of ell2)
+       pinwheel chart at alpha = beta = 0, x_gamma = x: x_alpha = x, x_beta = x/(2 kappa)
+  yes  on [kappa sqrt8, 4 kappa sqrt(1 - kappa^2/4)] Heron(2k,2k,z) is non-increasing (proved: d/dz = (16k^2 - 2z^2)/(4 sqrt(16k^2 - z^2)) <= 0 for z^2 >= 8k^2; the formula covers the endpoint; certified negative from kappa sqrt8 + 1e-6 on, 20 boxes) and CircleArea(2k,z,2) increases (1 boxes, certified, Arb series): so each cell bound, taken at opposite ends, is a lower bound on the whole cell
+
+Summary
+  checks reproduced: 161 of 161 ({'EXACT': 131, 'NUMERIC': 30}); disagreements: none
+  methods: {'EXACT-Qw': 29, 'ARB': 89, 'EXACT-Q': 12, 'EXACT-S': 1, 'EXACT-Q + sample': 30}
+  controls run: 161; controls that did not fail: none
+RESULT: PASS  (suite, 0 s)
